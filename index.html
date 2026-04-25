@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glennys Santana | Property Manager</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/logo.png">
+
+  <style>
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -40px;
+      left: 10px;
+      background: #000;
+      color: #fff;
+      padding: 10px 14px;
+      z-index: 1000;
+      text-decoration: none;        
+      border-radius: 6px;
+    }
+
+    .skip-link:focus {
+      top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="top-banner">
+    <div class="container banner-content">
+      <div class="brand">
+        <h1>Glennys Santana</h1>
+        <p>Property Manager</p>
+      </div>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#process">Process</a>
+        <a href="#application">Apply</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+
+        <div class="language-switcher">
+          <label for="languageSelect" class="visually-hidden">Select language</label>
+          <select id="languageSelect" onchange="changeLanguage(this.value)">
+            <option value="index.html">English</option>
+            <option value="es.html">Español</option>
+          </select>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-title container">
+    <h2>Rental Management &amp; Leasing Support</h2>
+    <p>Professional and transparent rental coordination for applicants and property owners.</p>
+  </section>
+
+  <main class="container" id="main-content">
+    <section class="intro-section" id="about">
+      <div class="profile-image">
+        <img src="image/glennys.jpg" alt="Portrait of Glennys Santana, a professional property manager">
+      </div>
+
+      <div class="intro-text">
+        <h2>About Glennys Santana</h2>
+        <h3>Professional Property Manager</h3>
+
+        <p>
+          Glennys Santana is a dedicated property manager focused on providing
+          organized, transparent, and professional rental support for property
+          owners and prospective tenants.
+        </p>
+
+        <p>
+          She works closely with applicants throughout the rental process, helping
+          them understand requirements, schedule property tours, and move through
+          each step with clarity and confidence.
+        </p>
+
+        <p>
+          With a strong emphasis on communication, reliability, and professionalism,
+          Glennys is committed to making the leasing experience smooth, well
+          structured, and respectful for everyone involved.
+        </p>
+      </div>
+    </section>
+
+    <section class="content-section" id="services">
+      <div class="section-block">
+        <h2>Services</h2>
+        <ul>
+          <li>Tenant screening and application review</li>
+          <li>Rental listing and marketing support</li>
+          <li>Lease coordination</li>
+          <li>Scheduling property tours</li>
+          <li>Managing rental inquiries and tenant communication</li>
+          <li>Guiding applicants through the approval process</li>
+        </ul>
+      </div>
+
+      <div class="section-block">
+        <h2>Why Work With Glennys</h2>
+        <ul>
+          <li>Professional and organized rental management process</li>
+          <li>Clear and transparent communication</li>
+          <li>Responsive support for applicants and inquiries</li>
+          <li>Reliable coordination between tenants and property owners</li>
+          <li>A focus on professionalism and smooth leasing experiences</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <h2>Moments And Communities</h2>
+      <div class="gallery-grid">
+        <img src="image/communities.jpg" alt="Glennys Santana with colleagues">
+        <img src="image/moments.jpg" alt="Glennys Santana at a professional gathering">
+      </div>
+    </section>
+
+    <section class="process-section" id="process">
+      <h2>How the Rental Process Works</h2>
+
+      <div class="process-grid">
+        <div class="process-card">
+          <h3>1. View Property Details</h3>
+          <p>Review the available property information carefully before beginning the application process.</p>
+        </div>
+
+        <div class="process-card">
+          <h3>2. Submit Application</h3>
+          <p>Complete the rental application form with accurate information.</p>
+        </div>
+
+        <div class="process-card">
+          <h3>3. Refundable Application Fee Payment</h3>
+          <p>A refundable application fee is a payment that will be returned to you if your application is not approved or if you decide not to move forward after the tour.</p>
+        </div>
+
+        <div class="process-card">
+          <h3>4. Next Steps</h3>
+          <p>Qualified applicants will be contacted with updates, tour details, or further instructions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="application-section" id="application">
+      <h2>Rental Application Form</h2>
+      <p>Please complete this form accurately. All information provided will remain confidential and is required solely for the rental application approval process. Each adult (18+) applying to live in the unit must complete a separate application.</p>
+
+      <details class="application-dropdown">
+        <summary>Open Rental Application Form</summary>
+
+        <form class="application-form" id="rentalForm" action="https://formspree.io/f/xnjgpoga" method="POST">
+          <input type="hidden" name="_subject" value="New Rental Application">
+
+          <div class="form-grid"></div>
+
+          <div class="form-group">
+            <h4>PROPERTY INFORMATION</h4>
+          </div>
+
+          <div class="form-group">
+            <label for="propertyInformation">Property Information</label>
+            <input type="text" id="propertyInformation" name="propertyInformation">
+          </div>
+
+          <div class="form-group">
+            <label for="dateOfApplication">Date Of Application</label>
+            <input type="date" id="dateOfApplication" name="dateOfApplication" required>
+          </div>
+
+          <div class="form-group">
+            <label for="desiredMoveInDate">Desired Move In Date</label>
+            <input type="date" id="desiredMoveInDate" name="desiredMoveInDate" required>
+          </div>
+
+          <div class="form-group">
+            <label for="length">Lease Term Requested</label>
+            <select id="length" name="length">
+              <option value="">Select one</option>
+              <option>6 Months</option>
+              <option>12 Months</option>
+              <option>18 Months</option>
+              <option>24 Months</option>
+              <option>Month To Month</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <h4>APPLICANT INFORMATION</h4>
+          </div>
+
+          <div class="form-group">
+            <label for="fullLegalName">Full Legal Name</label>
+            <input type="text" id="fullLegalName" name="fullLegalName" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Mobile Number</label>
+            <input type="tel" id="phone" name="phone" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="dateOfBirth">Date Of Birth</label>
+            <input type="date" id="dateOfBirth" name="dateOfBirth">
+          </div>
+
+          <div class="form-group">
+            <label for="status">Citizenship Or Residency Status</label>
+            <select id="status" name="status">
+              <option value="">Select one</option>
+              <option>US Citizen</option>
+              <option>Permanent Resident</option>
+              <option>Non Citizen Or Temporary Resident</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <h4>RESIDENCY HISTORY</h4>
+          </div>
+
+          <div class="form-group">
+            <label for="currentAddress">Current Address</label>
+            <input type="text" id="currentAddress" name="currentAddress">
+          </div>
+
+          <div class="form-group">
+            <label for="previousAddress">Previous Address</label>
+            <input type="text" id="previousAddress" name="previousAddress">
+          </div>
+
+          <div class="form-group">
+            <h4>EMPLOYMENT AND INCOME</h4>
+          </div>
+
+          <div class="form-group">
+            <label for="currentEmployer">Current Employer</label>
+            <input type="text" id="currentEmployer" name="currentEmployer">
+          </div>
+
+          <div class="form-group">
+            <label for="grossIncome">Monthly Gross Income</label>
+            <input type="text" id="grossIncome" name="grossIncome">
+          </div>
+
+          <div class="form-group">
+            <label for="incomeSources">Other Sources Of Income</label>
+            <select id="incomeSources" name="incomeSources">
+              <option value="">Choose</option>
+              <option>None</option>
+              <option>Alimony</option>
+              <option>Child Support</option>
+              <option>Disability Benefits</option>
+              <option>Retirement Income</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <h4>FINANCIAL AND BACKGROUND</h4>
+          </div>
+
+          <div class="form-group">
+            <label for="creditScore">Credit Score</label>
+            <input type="text" id="creditScore" name="creditScore">
+          </div>
+
+          <div class="form-group">
+            <label for="eviction">Have You Ever Been Evicted</label>
+            <select id="eviction" name="eviction">
+              <option value="">Select one</option>
+              <option>Yes</option>
+              <option>No</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="evictionExplanation">If Yes, Explain</label>
+            <input type="text" id="evictionExplanation" name="evictionExplanation">
+          </div>
+
+          <div class="form-group">
+            <label for="crime">Have You Ever Been Convicted Of A Crime</label>
+            <select id="crime" name="crime">
+              <option value="">Select one</option>
+              <option>Yes</option>
+              <option>No</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="crimeExplanation">If Yes, Explain</label>
+            <input type="text" id="crimeExplanation" name="crimeExplanation">
+          </div>
+
+          <div class="form-group">
+            <h4>ADDITIONAL INFORMATION</h4>
+          </div>
+
+          <div class="form-group">
+            <label for="reason">Reason For Moving</label>
+            <input type="text" id="reason" name="reasonForMoving">
+          </div>
+
+          <div class="form-group">
+            <label for="adults">Number Of Applicants Or Adults</label>
+            <select id="adults" name="adultApplicants">
+              <option value="">Select one</option>
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="applicants">Name Of Applicants</label>
+            <input type="text" id="applicants" name="applicantNames" required>
+          </div>
+
+          <div class="form-group">
+            <label for="number">Number Of Occupants</label>
+            <select id="number" name="amount">
+              <option value="">Select one</option>
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5+</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="petInfo">Pet Information, Type And Breed</label>
+            <input type="text" id="petInfo" name="information">
+          </div>
+
+          <div class="form-group">
+            <label for="vehicleInfo">Vehicle Information, Make, Model, Color And Plate Number</label>
+            <input type="text" id="vehicleInfo" name="explanation">
+          </div>
+
+          <div class="form-group">
+            <label for="references">References</label>
+            <select id="references" name="reference">
+              <option value="">Choose</option>
+              <option>Previous Landlord</option>
+              <option>Employer</option>
+              <option>Personal Reference</option>
+              <option>Family Member</option>
+              <option>Co Worker</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="contact">Emergency Contact, Full Name, Relationship And Phone</label>
+            <input type="text" id="contact" name="emergencyContact">
+          </div>
+
+          <div class="form-group full-width">
+            <h4>PAYMENT METHOD</h4>
+          </div>
+
+          <div class="form-group full-width">
+            <div class="payment-method-card">
+              <span class="payment-label">Application Fee Payment Method</span>
+              <div class="payment-method-value">Chime</div>
+              <p class="payment-method-note">
+                Chime is the default payment method for application fees. Payment instructions
+                will be shown after successful form submission.
+              </p>
+            </div>
+
+            <input type="hidden" name="paymentMethod" value="Chime">
+          </div>
+
+          <div class="form-group full-width">
+            <div class="certification-box">
+              <label class="certification-label">
+                <input type="checkbox" name="agreement" value="Yes" required>
+                I certify that all information provided in this application is complete and accurate to the best of my knowledge. I understand that providing false or misleading information may result in denial of my application. I authorize the landlord/property manager to verify the information provided.
+              </label>
+            </div>
+
+            <p id="formStatus" class="form-status" aria-live="polite" role="status"></p>
+            <button type="submit" class="submit-button">Submit Application</button>
+          </div>
+        </form>
+      </details>
+    </section>
+
+    <section class="faq-section" id="faq">
+      <h2>Rental Process FAQ</h2>
+
+      <details class="faq-dropdown">
+        <summary>How do I apply for a rental?</summary>
+        <p>
+          You can apply by completing the rental application form on this website.
+        </p>
+      </details>
+
+      <details class="faq-dropdown">
+        <summary>Is there an application fee?</summary>
+        <p>
+          Yes, there is a refundable application fee of $75, which is paid through Chime after your application is submitted.
+        </p>
+      </details>
+
+      <details class="faq-dropdown">
+        <summary>Are listings always available?</summary>
+        <p>
+          Not always. Rental availability may change at any time.
+        </p>
+      </details>
+
+      <details class="faq-dropdown">
+        <summary>How will I be contacted after applying?</summary>
+        <p>
+          Applicants are typically contacted using the email address or phone number
+          provided in the application form.
+        </p>
+      </details>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <h2>Contact Information</h2>
+      <p><strong>Email:</strong> glennyssantana0@gmail.com</p>
+      <p><strong>Phone:</strong> +1 315-272-3641</p>
+
+      <div class="contact-buttons">
+        <a href="mailto:glennyssantana0@gmail.com" class="contact-button">Contact Glennys</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <h3>Glennys Santana</h3>
+      <p>Property Manager</p>
+      <p>Email: glennyssantana0@gmail.com</p>
+      <p>Phone: +1 315-272-3641</p>
+      <p class="copyright">&copy; 2026 Glennys Santana. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+  <script>
+    (function () {
+      emailjs.init("MMFkKeVHUgHRdrTTU");
+    })();
+
+    const rentalForm = document.getElementById("rentalForm");
+    const formStatus = document.getElementById("formStatus");
+
+    function changeLanguage(page) {
+      window.location.href = page;
+    }
+
+    function generateApplicationID() {
+      const random = Math.floor(100000 + Math.random() * 900000);
+      const date = new Date().toISOString().slice(0, 10).replace(/-/g, "");
+      return "APP-" + date + "-" + random;
+    }
+
+    if (rentalForm) {
+      rentalForm.addEventListener("submit", async function (e) {
+        e.preventDefault();
+
+        formStatus.textContent = "Submitting application...";
+        formStatus.style.color = "#049fc0";
+
+        const submitButton = rentalForm.querySelector('button[type="submit"]');
+        if (submitButton) submitButton.disabled = true;
+
+        const appId = generateApplicationID();
+
+        let existingAppId = rentalForm.querySelector('input[name="applicationID"]');
+        if (existingAppId) {
+          existingAppId.remove();
+        }
+
+        const appIdInput = document.createElement("input");
+        appIdInput.type = "hidden";
+        appIdInput.name = "applicationID";
+        appIdInput.value = appId;
+        rentalForm.appendChild(appIdInput);
+
+        localStorage.setItem("applicationID", appId);
+
+        const formData = new FormData(rentalForm);
+
+        try {
+          await emailjs.send("service_vx2qsvw", "template_ygb9efw", {
+            name: formData.get("fullLegalName"),
+            email: formData.get("email"),
+            application_id: appId
+          });
+
+          const response = await fetch(rentalForm.action, {
+            method: "POST",
+            body: formData,
+            headers: {
+              Accept: "application/json"
+            }
+          });
+
+          if (response.ok) {
+            formStatus.textContent = "Application submitted successfully. Redirecting...";
+            formStatus.style.color = "green";
+
+            setTimeout(() => {
+              window.location.href = "thankyou.html";
+            }, 1000);
+          } else {
+            formStatus.textContent = "Something went wrong. Please try again.";
+            formStatus.style.color = "red";
+            if (submitButton) submitButton.disabled = false;
+          }
+        } catch (error) {
+          formStatus.textContent = "Network error. Please check your connection and try again.";
+          formStatus.style.color = "red";
+          if (submitButton) submitButton.disabled = false;
+        }
+      });
+    }
+  </script>
+</body>
+</html>
